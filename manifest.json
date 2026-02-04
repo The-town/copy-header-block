@@ -1,0 +1,11 @@
+{
+	"id": "copy-header-block",
+	"name": "Copy Header Block",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Copy header block to clipboard.",
+	"author": "The Town",
+	"authorUrl": "https://note.com/the_town/n/n0bbae2cc413d",
+	"isDesktopOnly": false,
+	"styles": ["styles.css"]
+}

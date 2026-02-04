@@ -1,0 +1,36 @@
+/* Wrap: heading and button in one row */
+.copy-header-block-wrap {
+	display: flex;
+	align-items: center;
+	gap: 0.5em;
+}
+
+.copy-header-block-wrap > h1,
+.copy-header-block-wrap > h2,
+.copy-header-block-wrap > h3,
+.copy-header-block-wrap > h4,
+.copy-header-block-wrap > h5,
+.copy-header-block-wrap > h6 {
+	margin: 0;
+	flex: 1 1 auto;
+}
+
+.copy-header-block-btn-wrap {
+	flex: 0 0 auto;
+	opacity: 0;
+	transition: opacity 0.15s ease;
+}
+
+.copy-header-block-wrap:hover .copy-header-block-btn-wrap {
+	opacity: 1;
+}
+
+.copy-header-block-btn {
+	cursor: pointer;
+	font-size: 0.75em;
+	padding: 0.2em 0.5em;
+}
+
+.copy-header-block-btn:hover {
+	opacity: 0.9;
+}
